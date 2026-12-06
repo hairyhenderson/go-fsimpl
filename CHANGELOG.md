@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.5.2](https://github.com/hairyhenderson/go-fsimpl/compare/v0.5.1...v0.5.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1628](https://github.com/hairyhenderson/go-fsimpl/issues/1628)) ([07d1c57](https://github.com/hairyhenderson/go-fsimpl/commit/07d1c574d39021007a83628232c492284be60c30))
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1634](https://github.com/hairyhenderson/go-fsimpl/issues/1634)) ([b2f3438](https://github.com/hairyhenderson/go-fsimpl/commit/b2f34387ccbe83f4360cbe3ec3710d19a75f9417))
+* **gomod:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.21 ([#1631](https://github.com/hairyhenderson/go-fsimpl/issues/1631)) ([8d60aae](https://github.com/hairyhenderson/go-fsimpl/commit/8d60aaed6bb087309b5f8f322e4c4d051721b35e))
+* **gomod:** update module github.com/aws/aws-sdk-go-v2/service/ssm to v1.84.0 ([#1632](https://github.com/hairyhenderson/go-fsimpl/issues/1632)) ([1309618](https://github.com/hairyhenderson/go-fsimpl/commit/1309618c66acbc61166ce3ab6807fc45b7c8a18d))
+* **gomod:** update module github.com/aws/smithy-go to v1.28.11 ([#1635](https://github.com/hairyhenderson/go-fsimpl/issues/1635)) ([143e6fc](https://github.com/hairyhenderson/go-fsimpl/commit/143e6fcad5008148f784c3191beb931f2ec068a7))
+* **gomod:** update module github.com/johannesboyne/gofakes3 to v1.3.0 ([#1636](https://github.com/hairyhenderson/go-fsimpl/issues/1636)) ([11ef4d4](https://github.com/hairyhenderson/go-fsimpl/commit/11ef4d49a9f94aa9d14668a26e1c315969cd0fb0))
+* **gomod:** update module google.golang.org/api to v0.317.0 ([#1637](https://github.com/hairyhenderson/go-fsimpl/issues/1637)) ([483710a](https://github.com/hairyhenderson/go-fsimpl/commit/483710ae8619516d2f07004f22ae56838910cb07))
+
 ## [0.5.1](https://github.com/hairyhenderson/go-fsimpl/compare/v0.5.0...v0.5.1) (2026-11-25)
 
 
