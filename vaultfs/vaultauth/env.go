@@ -32,8 +32,9 @@ import (
 //
 // # token
 //
-// The [NewTokenAuth] is called, using the token from $VAULT_TOKEN, or the
-// token contained in $HOME/.vault-token.
+// The [NewTokenAuth] is called, using the token from $VAULT_TOKEN, the token
+// provided by the external token helper configured for the Vault CLI (if
+// any), or the token contained in $HOME/.vault-token.
 //
 // Note that this auth method is provided as a convenience, and is not intended
 // to be heavily depended upon. It is recommended that you use the auth methods
