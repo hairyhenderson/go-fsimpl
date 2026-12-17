@@ -1,6 +1,7 @@
 package vaultauth
 
 import (
+	"context"
 	"io/fs"
 	"os"
 	"path"
@@ -9,6 +10,7 @@ import (
 	"strings"
 	"testing"
 	"testing/fstest"
+	"time"
 
 	"github.com/hairyhenderson/go-fsimpl/internal/tests/fakevault"
 	"github.com/stretchr/testify/assert"
@@ -176,4 +178,23 @@ func TestTokenLogin_TokenHelperError(t *testing.T) {
 			assert.ErrorContains(t, err, d.err)
 		})
 	}
+}
+
+func TestTokenLogin_TokenHelperInterrupted(t *testing.T) {
+	v := fakevault.Server(t)
+
+	t.Setenv("VAULT_TOKEN", "")
+	// the sleep child process outlives the shell, and holds its output
+	setupTokenHelper(t, "sleep 30")
+
+	ctx, cancel := context.WithTimeout(t.Context(), 100*time.Millisecond)
+	defer cancel()
+
+	start := time.Now()
+
+	// ~/.vault-token isn't read once the context is done
+	m := &tokenAuthMethod{fsys: tokenFileFS(t)}
+	_, err := m.Login(ctx, v)
+	require.ErrorIs(t, err, context.DeadlineExceeded)
+	assert.Less(t, time.Since(start), 10*time.Second)
 }
