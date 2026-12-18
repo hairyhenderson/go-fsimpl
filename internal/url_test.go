@@ -29,3 +29,11 @@ func TestSubURL(t *testing.T) {
 	require.NoError(t, err)
 	assert.Equal(t, "consul:///dir/sub/foo?param1=foo&param2=bar&param3=baz", sub.String())
 }
+
+func TestSubURLWithInvalidReference(t *testing.T) {
+	// a key or file name may contain a bare "%", which url.Parse rejects
+	base := tests.MustURL("consul:///dir/")
+	sub, err := SubURL(base, "100%done")
+	require.NoError(t, err)
+	assert.Equal(t, "consul:///dir/100%25done", sub.String())
+}

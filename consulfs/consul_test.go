@@ -6,6 +6,7 @@ import (
 	"io"
 	"io/fs"
 	"net/http"
+	"net/http/httptest"
 	"net/url"
 	"runtime"
 	"testing"
@@ -354,4 +355,25 @@ func TestOnlyChildren(t *testing.T) {
 		"dir/1", "dir/2", "dir/3",
 		"dir/4/4.1", "dir/4/4.2", "dir/4/4.3",
 	}))
+}
+
+// Consul keys are arbitrary strings, so a key can contain characters that are not valid in a
+// URL reference, like a bare percent sign. Listing a prefix that holds one must not fail.
+func TestReadDirWithPercentInKey(t *testing.T) {
+	files := map[string]consulKVEntry{
+		"/v1/kv/":         {Keys: []string{"100%done"}},
+		"/v1/kv/100%done": {Value: "done"},
+	}
+	srv := httptest.NewServer(fakeConsulHandler(t, files))
+	t.Cleanup(srv.Close)
+
+	fsys, err := New(tests.MustURL("consul:///"))
+	require.NoError(t, err)
+
+	fsys = WithConfigFS(&api.Config{Address: srv.URL}, fsys)
+
+	de, err := fs.ReadDir(fsys, ".")
+	require.NoError(t, err)
+	require.Len(t, de, 1)
+	assert.Equal(t, "100%done", de[0].Name())
 }
