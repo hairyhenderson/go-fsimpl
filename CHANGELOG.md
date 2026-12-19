@@ -1,5 +1,40 @@
 # Changelog
 
+## [0.5.2](https://github.com/hairyhenderson/go-fsimpl/compare/v0.5.1...v0.5.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1628](https://github.com/hairyhenderson/go-fsimpl/issues/1628)) ([07d1c57](https://github.com/hairyhenderson/go-fsimpl/commit/07d1c574d39021007a83628232c492284be60c30))
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1634](https://github.com/hairyhenderson/go-fsimpl/issues/1634)) ([b2f3438](https://github.com/hairyhenderson/go-fsimpl/commit/b2f34387ccbe83f4360cbe3ec3710d19a75f9417))
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1643](https://github.com/hairyhenderson/go-fsimpl/issues/1643)) ([56e8786](https://github.com/hairyhenderson/go-fsimpl/commit/56e8786888e199fdb71019c4462ef0ee1b2f80aa))
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1661](https://github.com/hairyhenderson/go-fsimpl/issues/1661)) ([62fad40](https://github.com/hairyhenderson/go-fsimpl/commit/62fad40a6637589f78a8aa37dd9a14c177c0ac3b))
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1667](https://github.com/hairyhenderson/go-fsimpl/issues/1667)) ([ab24977](https://github.com/hairyhenderson/go-fsimpl/commit/ab24977136bb86f210a7a66e8ec6eef0da42b748))
+* **gomod:** update module cloud.google.com/go/secretmanager to v1.25.0 ([#1652](https://github.com/hairyhenderson/go-fsimpl/issues/1652)) ([60c8435](https://github.com/hairyhenderson/go-fsimpl/commit/60c8435c789b19c62c7c4df26c49f2d50489d04a))
+* **gomod:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.21 ([#1631](https://github.com/hairyhenderson/go-fsimpl/issues/1631)) ([8d60aae](https://github.com/hairyhenderson/go-fsimpl/commit/8d60aaed6bb087309b5f8f322e4c4d051721b35e))
+* **gomod:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.26 ([#1648](https://github.com/hairyhenderson/go-fsimpl/issues/1648)) ([7b183ab](https://github.com/hairyhenderson/go-fsimpl/commit/7b183ab438e7ac505437330aa5b18e72bb0cd530))
+* **gomod:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.27 ([#1657](https://github.com/hairyhenderson/go-fsimpl/issues/1657)) ([2f79288](https://github.com/hairyhenderson/go-fsimpl/commit/2f792888598262a8f1e69f36d5f8ad5a7c6433ca))
+* **gomod:** update module github.com/aws/aws-sdk-go-v2/service/s3 to v1.117.0 ([#1639](https://github.com/hairyhenderson/go-fsimpl/issues/1639)) ([6ae6474](https://github.com/hairyhenderson/go-fsimpl/commit/6ae64744b5a2ff67cc847b83748a9958936c7174))
+* **gomod:** update module github.com/aws/aws-sdk-go-v2/service/ssm to v1.84.0 ([#1632](https://github.com/hairyhenderson/go-fsimpl/issues/1632)) ([1309618](https://github.com/hairyhenderson/go-fsimpl/commit/1309618c66acbc61166ce3ab6807fc45b7c8a18d))
+* **gomod:** update module github.com/aws/smithy-go to v1.28.11 ([#1635](https://github.com/hairyhenderson/go-fsimpl/issues/1635)) ([143e6fc](https://github.com/hairyhenderson/go-fsimpl/commit/143e6fcad5008148f784c3191beb931f2ec068a7))
+* **gomod:** update module github.com/aws/smithy-go to v1.28.12 ([#1641](https://github.com/hairyhenderson/go-fsimpl/issues/1641)) ([78ccda9](https://github.com/hairyhenderson/go-fsimpl/commit/78ccda926fd26682391b9bb91bd722b72ea61658))
+* **gomod:** update module github.com/aws/smithy-go to v1.28.13 ([#1645](https://github.com/hairyhenderson/go-fsimpl/issues/1645)) ([dc3971a](https://github.com/hairyhenderson/go-fsimpl/commit/dc3971a891b5e77d295e147db27393686b362aad))
+* **gomod:** update module github.com/aws/smithy-go to v1.29.0 ([#1662](https://github.com/hairyhenderson/go-fsimpl/issues/1662)) ([ca26883](https://github.com/hairyhenderson/go-fsimpl/commit/ca26883292509d16c809923175100f9d6d2ff8b3))
+* **gomod:** update module github.com/aws/smithy-go to v1.30.0 ([#1672](https://github.com/hairyhenderson/go-fsimpl/issues/1672)) ([6a43cc3](https://github.com/hairyhenderson/go-fsimpl/commit/6a43cc3f330906b0bfa2d93c64b6fb996c14b237))
+* **gomod:** update module github.com/azure/azure-sdk-for-go/sdk/storage/azblob to v1.8.4 ([#1642](https://github.com/hairyhenderson/go-fsimpl/issues/1642)) ([71a3df8](https://github.com/hairyhenderson/go-fsimpl/commit/71a3df8377cc4ee7c3929e92b1ad2083461e2bb7))
+* **gomod:** update module github.com/go-git/go-git/v5 to v5.19.4 ([#1646](https://github.com/hairyhenderson/go-fsimpl/issues/1646)) ([f39e741](https://github.com/hairyhenderson/go-fsimpl/commit/f39e7415da89be0e5d13e58ababef0d7b12d93f7))
+* **gomod:** update module github.com/googleapis/gax-go/v2 to v2.27.1 ([#1649](https://github.com/hairyhenderson/go-fsimpl/issues/1649)) ([c451bba](https://github.com/hairyhenderson/go-fsimpl/commit/c451bba9098b720327e43d4897694791219b6aa3))
+* **gomod:** update module github.com/johannesboyne/gofakes3 to v1.3.0 ([#1636](https://github.com/hairyhenderson/go-fsimpl/issues/1636)) ([11ef4d4](https://github.com/hairyhenderson/go-fsimpl/commit/11ef4d49a9f94aa9d14668a26e1c315969cd0fb0))
+* **gomod:** update module github.com/johannesboyne/gofakes3 to v1.4.0 ([#1647](https://github.com/hairyhenderson/go-fsimpl/issues/1647)) ([320fd78](https://github.com/hairyhenderson/go-fsimpl/commit/320fd789b7a8960e570869620d94d27b91fdf732))
+* **gomod:** update module go.opentelemetry.io/contrib/propagators/autoprop to v0.73.0 ([#1656](https://github.com/hairyhenderson/go-fsimpl/issues/1656)) ([1b4e9eb](https://github.com/hairyhenderson/go-fsimpl/commit/1b4e9eb47d8b50f79595e4f5bab686a808e04089))
+* **gomod:** update module gocloud.dev to v0.50.0 ([#1655](https://github.com/hairyhenderson/go-fsimpl/issues/1655)) ([e4e412d](https://github.com/hairyhenderson/go-fsimpl/commit/e4e412d1926192086767bc1e5af5bab99d3f9854))
+* **gomod:** update module golang.org/x/crypto to v0.61.0 ([#1664](https://github.com/hairyhenderson/go-fsimpl/issues/1664)) ([0c4a33e](https://github.com/hairyhenderson/go-fsimpl/commit/0c4a33ecc55c8567fcfdf38e829764918e87524a))
+* **gomod:** update module google.golang.org/api to v0.317.0 ([#1637](https://github.com/hairyhenderson/go-fsimpl/issues/1637)) ([483710a](https://github.com/hairyhenderson/go-fsimpl/commit/483710ae8619516d2f07004f22ae56838910cb07))
+* **gomod:** update module google.golang.org/api to v0.318.0 ([#1668](https://github.com/hairyhenderson/go-fsimpl/issues/1668)) ([4ab187c](https://github.com/hairyhenderson/go-fsimpl/commit/4ab187c55d3e6b95710f524323920c4f378e8f21))
+* **gomod:** update module google.golang.org/grpc to v1.85.1 ([#1663](https://github.com/hairyhenderson/go-fsimpl/issues/1663)) ([4f1f0b0](https://github.com/hairyhenderson/go-fsimpl/commit/4f1f0b0a29209b83e265f51e5bf877d11999a551))
+* **gomod:** update module google.golang.org/grpc to v1.86.0 ([#1671](https://github.com/hairyhenderson/go-fsimpl/issues/1671)) ([81fe207](https://github.com/hairyhenderson/go-fsimpl/commit/81fe2077e7ba7ae8b709cb52f1a3230ae743d748))
+* **gomod:** update opentelemetry-go monorepo to v1.48.0 ([#1653](https://github.com/hairyhenderson/go-fsimpl/issues/1653)) ([14cbd8a](https://github.com/hairyhenderson/go-fsimpl/commit/14cbd8a8785bd91d0f5d640df3347f66b0d80f4a))
+
 ## [0.5.1](https://github.com/hairyhenderson/go-fsimpl/compare/v0.5.0...v0.5.1) (2026-11-25)
 
 
