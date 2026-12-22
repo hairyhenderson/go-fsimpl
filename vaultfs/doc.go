@@ -27,6 +27,10 @@
 // will send a POST request to the Vault API, except when the K/V Version 2
 // secret engine is in use.
 //
+// Because a POST request can create or change data in Vault, only pass file
+// names from trusted sources to vaultfs. Names can't reach paths outside the
+// filesystem's base path, but query parameters in a name are sent to Vault.
+//
 // In general, data is read from Vault in the same way as with the Vault CLI -
 // that is, the "/v1" prefix is not needed, and with the K/V Version 2 secret
 // engine the "data" prefix should not be provided.

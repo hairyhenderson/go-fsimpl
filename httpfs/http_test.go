@@ -74,6 +74,20 @@ func setupHTTP(t *testing.T) *httptest.Server {
 	return srv
 }
 
+func TestHttpFS_Escapes(t *testing.T) {
+	fsys, err := New(tests.MustURL("https://example.com/tenant/"))
+	require.NoError(t, err)
+
+	_, err = fsys.Open("%2e%2e/admin/users")
+	require.Error(t, err)
+
+	_, err = fs.Sub(fsys, "%2e%2e")
+	require.Error(t, err)
+
+	_, err = fsys.(fs.SubFS).Sub("../admin")
+	require.Error(t, err)
+}
+
 func TestHttpFS(t *testing.T) {
 	ctx := t.Context()
 

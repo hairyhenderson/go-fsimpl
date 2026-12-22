@@ -135,6 +135,9 @@ func TestOpen(t *testing.T) {
 		_, err = fsys.Open("bo\\gus")
 		require.Error(t, err)
 	}
+
+	_, err = fsys.Open("%2e%2e/secret")
+	require.Error(t, err)
 }
 
 func TestReadFile(t *testing.T) {

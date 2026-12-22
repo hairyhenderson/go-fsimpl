@@ -398,13 +398,16 @@ func (f *consulFile) Stat() (fs.FileInfo, error) {
 	return f.fi, nil
 }
 
-func (f *consulFile) childFile(childName string) *consulFile {
+func (f *consulFile) childFile(childName string) (*consulFile, error) {
 	parent := *f.u
 	if !strings.HasSuffix(parent.Path, "/") {
 		parent.Path += "/"
 	}
 
-	childURL, _ := internal.SubURL(&parent, childName)
+	childURL, err := internal.SubURL(&parent, childName)
+	if err != nil {
+		return nil, err
+	}
 
 	cf := &consulFile{
 		ctx:       f.ctx,
@@ -414,7 +417,17 @@ func (f *consulFile) childFile(childName string) *consulFile {
 		queryOpts: f.queryOpts,
 	}
 
-	return cf
+	return cf, nil
+}
+
+func (f *consulFile) childInfo(childName string) (fs.FileInfo, error) {
+	child, err := f.childFile(childName)
+	if err != nil {
+		return nil, err
+	}
+	defer child.Close()
+
+	return child.Stat()
 }
 
 func (f *consulFile) ReadDir(n int) ([]fs.DirEntry, error) {
@@ -453,10 +466,7 @@ func (f *consulFile) ReadDir(n int) ([]fs.DirEntry, error) {
 			continue
 		}
 
-		child := f.childFile(path.Base(childName))
-		defer child.Close()
-
-		fi, err := child.Stat()
+		fi, err := f.childInfo(path.Base(childName))
 		if err != nil {
 			return nil, &fs.PathError{Op: "readDir", Path: f.name, Err: err}
 		}

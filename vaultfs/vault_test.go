@@ -126,6 +126,9 @@ func TestOpen(t *testing.T) {
 		_, err = fsys.Open("bo\\gus")
 		require.Error(t, err)
 	}
+
+	_, err = fsys.Open("%2e%2e/%2e%2e/auth/token/create?policies=default")
+	require.Error(t, err)
 }
 
 func jsonMap(b []byte) map[string]string {
