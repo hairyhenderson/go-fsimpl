@@ -14,7 +14,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.0
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.53.0
 	github.com/aws/aws-sdk-go-v2/service/ssm v1.86.0
-	github.com/aws/smithy-go v1.30.1
+	github.com/aws/smithy-go v1.31.0
 	github.com/fsouza/fake-gcs-server v1.56.1
 	github.com/go-git/go-billy/v5 v5.9.2
 	github.com/go-git/go-git/v5 v5.19.4
