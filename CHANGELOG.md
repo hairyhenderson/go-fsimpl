@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.5.3](https://github.com/hairyhenderson/go-fsimpl/compare/v0.5.2...v0.5.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1681](https://github.com/hairyhenderson/go-fsimpl/issues/1681)) ([304a9f2](https://github.com/hairyhenderson/go-fsimpl/commit/304a9f2ad6be6d4b5be6b1f28269454567122106))
+* **gomod:** update aws-sdk-go-v2 monorepo ([#1689](https://github.com/hairyhenderson/go-fsimpl/issues/1689)) ([660c8ad](https://github.com/hairyhenderson/go-fsimpl/commit/660c8adf3f304f2e8efa95120093be26a6ba7d8c))
+* **gomod:** update module cloud.google.com/go/secretmanager to v1.26.0 ([#1682](https://github.com/hairyhenderson/go-fsimpl/issues/1682)) ([57d31b3](https://github.com/hairyhenderson/go-fsimpl/commit/57d31b3777065b547d92ffcab0dd21a0dfa3ab6a))
+* **gomod:** update module github.com/aws/smithy-go to v1.31.1 ([#1685](https://github.com/hairyhenderson/go-fsimpl/issues/1685)) ([72777a5](https://github.com/hairyhenderson/go-fsimpl/commit/72777a5ed13d977f1462cf0c5134b5c771d3ac4a))
+* **gomod:** update module github.com/aws/smithy-go to v1.31.2 ([#1687](https://github.com/hairyhenderson/go-fsimpl/issues/1687)) ([2410b8c](https://github.com/hairyhenderson/go-fsimpl/commit/2410b8c29a6d67ae065dfb06fd64b2821fd3bacd))
+* **gomod:** update module github.com/go-git/go-git/v5 to v5.19.5 ([#1686](https://github.com/hairyhenderson/go-fsimpl/issues/1686)) ([02c83ea](https://github.com/hairyhenderson/go-fsimpl/commit/02c83eaf214e3d8efcaed3b3fadcaef6284b473f))
+* **gomod:** update module gocloud.dev to v0.51.0 ([#1694](https://github.com/hairyhenderson/go-fsimpl/issues/1694)) ([1d08fde](https://github.com/hairyhenderson/go-fsimpl/commit/1d08fde2cdb3be761bd5db76070850d43fc35a92))
+
 ## [0.5.2](https://github.com/hairyhenderson/go-fsimpl/compare/v0.5.1...v0.5.2) (2026-12-22)
 
 
