@@ -51,7 +51,8 @@
 // by implementing the [github.com/hashicorp/vault/api.AuthMethod] interface.
 //
 // By default, the $VAULT_TOKEN environment variable will be used as the Vault
-// token, falling back to the content of $HOME/.vault-token.
+// token, falling back to the external token helper configured for the Vault
+// CLI (if any), then to the content of $HOME/.vault-token.
 //
 // When multiple files are opened simultaneously, the same authentication token
 // will be used for each of them, and will only be revoked when the last file is
